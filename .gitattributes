@@ -13,3 +13,7 @@ vendor/ linguist-vendored
 # Minified files
 *.min.js linguist-vendored
 *.min.css linguist-vendored
+
+# Exclude markup from language statistics
+*.html linguist-detectable=false
+*.cshtml linguist-detectable=false
