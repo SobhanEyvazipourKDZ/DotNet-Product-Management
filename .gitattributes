@@ -1,2 +1,15 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+
+# Build outputs
+bin/ linguist-vendored
+obj/ linguist-vendored
+
+# Dependencies
+node_modules/ linguist-vendored
+vendor/ linguist-vendored
+
+# Minified files
+*.min.js linguist-vendored
+*.min.css linguist-vendored
